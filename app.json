@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "@privy-io/expo-starter",
+    "slug": "expo-starter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "myapp",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/images/android-icon-foreground.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "usesAppleSignIn": true,
+      "supportsTablet": true,
+      "bundleIdentifier": "com.aditya.privy",
+      "associatedDomains": [
+        "webcredentials:<your-associated-domain>",
+        "webcredentials:<your-associated-domain>"
+      ],
+      "infoPlist": {
+        "NSAppTransportSecurity": {
+          "NSAllowsArbitraryLoads": true
+        },
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "dev.privy.example"
+    },
+    "extra": {
+      "privyAppId": "cmgtqi9nw00anjo0ba9gjguyd",
+      "privyClientId": "client-WY6RdNcoYdKF5UidYhUos5R9LJyvKWwYuXUoDcsFPpt4K",
+      "passkeyAssociatedDomain": "https://<your-associated-domain>",
+      "router": {},
+      "eas": {
+        "projectId": "823b0d55-417a-4d76-99fd-3cc30ca1203c"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-apple-authentication",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "deploymentTarget": "17.5"
+          },
+          "android": {
+            "compileSdkVersion": 35
+          }
+        }
+      ],
+      "expo-font",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
